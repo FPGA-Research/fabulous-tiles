@@ -58,21 +58,21 @@ top2bot_B_ADDR[4|4|4|4] , [EE4END4|E6END3|E6END1|GND0]
 [top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[E2MID6|E2MID2|VCC0|GND0]
 [top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[E2END4|E2END3|E6END3|E1END3]
 [top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[EE4END5|E2END2|E6END2|E1END0]
-[top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[EE4END15|E2END1|E6END0|E1END3]
+[top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[EE4END15|E2END1|E6END0]
 
 # top2bot_B_MEN0 - memory enable
 
 [top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[E2MID6|E2MID2|VCC0|GND0]
 [top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[E2END4|E2END3|E6END3|E1END3]
 [top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[EE4END5|E2END2|E6END2|E1END0]
-[top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[EE4END15|E2END1|E6END0|E1END3]
+[top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[EE4END15|E2END1|E6END0]
 
 # top2bot_B_REN0 - read enable
 
 [top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[E2MID6|E2MID2|VCC0|GND0]
 [top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[E2END4|E2END3|E6END3|E1END3]
 [top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[EE4END5|E2END2|E6END2|E1END0]
-[top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[EE4END15|E2END1|E6END0|E1END3]
+[top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[EE4END15|E2END1|E6END0]
 
 # East outputs
 
