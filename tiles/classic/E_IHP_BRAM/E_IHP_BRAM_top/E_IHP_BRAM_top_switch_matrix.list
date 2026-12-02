@@ -58,21 +58,21 @@ top2bot_B_ADDR[4|4|4|4] , [EE4END4|E6END3|E6END1|GND0]
 [top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[E2MID6|E2MID2|VCC0|GND0]
 [top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[E2END4|E2END3|E6END3|E1END3]
 [top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[EE4END5|E2END2|E6END2|E1END0]
-[top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[EE4END15|E2END1|E6END0|E1END3]
+[top2bot_B_WEN0|top2bot_B_WEN0|top2bot_B_WEN0],[EE4END15|E2END1|E6END0]
 
 # top2bot_B_MEN0 - memory enable
 
 [top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[E2MID6|E2MID2|VCC0|GND0]
 [top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[E2END4|E2END3|E6END3|E1END3]
 [top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[EE4END5|E2END2|E6END2|E1END0]
-[top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[EE4END15|E2END1|E6END0|E1END3]
+[top2bot_B_MEN0|top2bot_B_MEN0|top2bot_B_MEN0],[EE4END15|E2END1|E6END0]
 
 # top2bot_B_REN0 - read enable
 
 [top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[E2MID6|E2MID2|VCC0|GND0]
 [top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[E2END4|E2END3|E6END3|E1END3]
 [top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[EE4END5|E2END2|E6END2|E1END0]
-[top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[EE4END15|E2END1|E6END0|E1END3]
+[top2bot_B_REN0|top2bot_B_REN0|top2bot_B_REN0],[EE4END15|E2END1|E6END0]
 
 # East outputs
 
@@ -127,3 +127,8 @@ W1BEG [0|0] , [bot2top_A_DOUT7|bot2top_A_DOUT2]
 W1BEG [1|1] , [bot2top_A_DOUT6|bot2top_A_DOUT3]
 W1BEG [2|2] , [bot2top_A_DOUT5|bot2top_A_DOUT0]
 W1BEG [3|3] , [bot2top_A_DOUT4|bot2top_A_DOUT1]
+
+# Pad each multiplexer to a power of two inputs
+top2bot_B_WEN0,GND0
+top2bot_B_MEN0,GND0
+top2bot_B_REN0,GND0
